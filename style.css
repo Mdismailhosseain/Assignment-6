@@ -1,0 +1,46 @@
+*{
+    font-family: "Inter", sans-serif;
+}
+.second-section img{
+    width: 300px;
+    height: 200px;
+    background-size: cover;
+}
+.plant-btn{
+    background: green;
+    border-radius: 20px;
+    padding: 12px 18px 12px 20px;
+    margin-top: 10px;
+}
+.category{
+    font-weight: bold;
+    font-size: 20px;
+}
+.first-plant-cart{
+    height: 100%;
+    width: 240px;
+    background: white;
+    padding: 10px;
+}
+
+.all-plant-section {
+    padding:20px;
+}
+
+/* history */
+#history-container{
+    width: 150px;
+}
+/* categorise */
+#plant-categorise{
+    margin-bottom: 20px;
+}
+
+#categorise:hover{
+    background:green ;
+    margin-right: 8px;
+    color: white;
+    padding: 6px;
+    transition:200ms;
+}
+
